@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+images/
+outputs/
+weights/
+*.pt
+*.pth
+*.bin
+*.safetensors
